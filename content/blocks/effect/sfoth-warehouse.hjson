@@ -5,10 +5,10 @@ description: '''
 A warehouse that uses all the sword deity materials for it's construction, highly explosive, but it cannot be auto-targeted.
 '''
 type: StorageBlock
-itemCapacity: 40000
+itemCapacity: 60000
 size: 5
 category: effect
-health: 6000
+health: 8000
 armor: 25
 baseExplosiveness: 600
 priority: -1
@@ -25,7 +25,7 @@ underBullets: true
   windforceium/215
 	]
   research: {
-    parent: sfoth-vault
+    parent: sfoth-storage-facility
     requirements: [
   darkheartium/215
   firebrandium/215

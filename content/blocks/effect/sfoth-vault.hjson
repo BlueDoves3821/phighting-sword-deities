@@ -5,10 +5,10 @@ description: '''
 A vault that uses all the sword deity materials for it's construction, highly explosive, but it cannot be auto-targeted.
 '''
 type: StorageBlock
-itemCapacity: 18000
+itemCapacity: 20000
 size: 3
 category: effect
-health: 2100
+health: 4000
 armor: 20
 baseExplosiveness: 600
 priority: -1
@@ -25,7 +25,7 @@ underBullets: true
   windforceium/140
 	]
   research: {
-    parent: sfoth-factory
+    parent: sfoth-container
     requirements: [
   darkheartium/140
   firebrandium/140

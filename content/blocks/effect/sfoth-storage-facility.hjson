@@ -1,0 +1,39 @@
+name: '''
+SFOTH Storage Facility
+'''
+description: '''
+A storage facility that uses all the sword deity materials for it's construction, highly explosive, but it cannot be auto-targeted.
+'''
+type: StorageBlock
+itemCapacity: 40000
+size: 4
+category: effect
+health: 6000
+armor: 25
+baseExplosiveness: 300
+priority: -1
+targetable: false
+underBullets: true
+	requirements: [
+  darkheartium/190
+  firebrandium/190
+  ghostwalkerium/190
+  icedaggerium/190
+	 illuminaium/190
+  swordium/190
+  venomshankium/190
+  windforceium/190
+	]
+  research: {
+    parent: sfoth-vault
+    requirements: [
+  darkheartium/190
+  firebrandium/190
+  ghostwalkerium/190
+  icedaggerium/190
+	 illuminaium/190
+  swordium/190
+  venomshankium/190
+  windforceium/190
+]
+}

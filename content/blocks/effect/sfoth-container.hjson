@@ -1,0 +1,39 @@
+name: '''
+SFOTH Container
+'''
+description: '''
+A container that uses all the sword deity materials for it's construction, highly explosive, but it cannot be auto-targeted.
+'''
+type: StorageBlock
+itemCapacity: 15000
+size: 2
+category: effect
+health: 2500
+armor: 10
+baseExplosiveness: 50
+priority: -1
+targetable: false
+underBullets: true
+	requirements: [
+  darkheartium/65
+  firebrandium/65
+  ghostwalkerium/65
+  icedaggerium/65
+	 illuminaium/65
+  swordium/65
+  venomshankium/65
+  windforceium/65
+	]
+  research: {
+    parent: sfoth-factory
+    requirements: [
+  darkheartium/65
+  firebrandium/65
+  ghostwalkerium/65
+  icedaggerium/65
+	 illuminaium/65
+  swordium/65
+  venomshankium/65
+  windforceium/65
+]
+}
