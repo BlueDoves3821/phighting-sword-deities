@@ -22,6 +22,21 @@ details: "keep away from any important buildings due to it's explosive nature, a
     rotate: false
     rotateDraw: false
     rotateDrawEditor: false
+    minWarmup: 0.95
+    shootWarmupSpeed: 0.1
+drawer: {
+type: DrawTurret
+parts: [
+{
+suffix: "-warming"
+progress: warmup
+color: 70AC3000
+colorTo: A6FF47D5
+outline: false
+layerOffset: 0.01
+}
+]
+}
     shoot: {
     firstShotDelay: 45
   }
