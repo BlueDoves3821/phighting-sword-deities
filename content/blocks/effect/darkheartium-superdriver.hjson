@@ -1,0 +1,37 @@
+name: "[#70AC30]Darkheartium []Superdriver"
+description: '''
+basically the 66.6x overdrive but when given [#70AC30]darkheartium []liquid, it goes super fast, short rangex, sandbox only.
+'''
+details: '''
+note: this superdriver may cause issues to any overdriven blocks, use with caution.
+'''
+hideDetails: false
+type: OverdriveProjector
+category: effect
+hasBoost: true
+hasPower: false
+hasLiquids: true
+size: 2
+speedBoost: 67.6
+speedBoostPhase: 6600
+rangeBoostPhase: 2
+range: 20
+health: 1000
+liquidCapacity: 500
+baseColor: 70AC30
+phaseColor: 6DA82E
+hideDatabase: true
+consumes: {
+        liquids: {
+        liquids: [
+        darkheartium-liquid/1.67
+        ]
+        booster: true
+        optional: true
+        }
+    }
+requirements: [
+  swordium/300
+  darkheartium/300
+]
+BuildVisibility: sandboxOnly
