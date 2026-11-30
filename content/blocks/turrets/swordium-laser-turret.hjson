@@ -5,14 +5,15 @@ swordium/150
 name: "[#ff5959]Swordium []Laser Turret"
 description: '''
 Utilitizes the swords as ammo, hit-scanning.
-[#ff5959]Swordium: the usual ammo for the turret.
-[#70AC30]Darkheartium: applies darkheart's curse, which makes enemies affected by it more vunerable.
-[#861C00]Firebrandium: applies the melting status to units.
-[#C2C2C2]Ghostwalkerium: deals alot of damage to shield projectors.
-[#97CCE1]Icedaggerium: applies the freezing status to units.
-[#E2BAF5]Illumiaium: Higher damage, but uses more ammo per shot.
-[#A4C360]Venomshankium: applies the corroded status to units.
-[#929EAE]Windforceium: pushes units away whilst disarmering the units for a short time.
+[#ff5959]Swordium[]: The usual ammo for the turret.
+[#70AC30]Darkheartium[]: Applies [#70AC30]darkheart's []curse, which makes enemies affected by it more vunerable.
+[#861C00]Firebrandium[]: Applies the melting status to units.
+[#C2C2C2]Ghostwalkerium[]: Deals alot of shield damage.
+[#97CCE1]Icedaggerium[]: Applies [#97CCE1]icedagger's []freezing status to units.
+[#E2BAF5]Illumiaium[]: Higher damage, but uses more ammo per shot.
+[#A4C360]Venomshankium[]: Applies the corroded status to units, spawns [#A4C360]venomshankium's []minion next to units hit by the laser.
+[grey](as well as near the turret)[]
+[#929EAE]Windforceium[]: Pushes units away whilst disarming the units for a short time.
 '''
 hasShadow: false
 health: 1000
@@ -134,7 +135,7 @@ icedaggerium: {
     lifetime: 18
     length: 500
     pierce: true
-    status: freezing
+    status: icedaggers-freezing
     statusDuration: 800
     colors: [
       97CCE1,
@@ -167,6 +168,10 @@ venomshankium: {
     pierce: true
     status: corroded
     statusDuration: 1000
+    fragBullets: 1
+    fragBullet: {
+    spawnUnit: venomshankium-minion
+    }
     colors: [
       A4C360,
       ffffff
