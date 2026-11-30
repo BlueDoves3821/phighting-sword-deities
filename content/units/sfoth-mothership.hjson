@@ -325,7 +325,7 @@ shootSound: shootTank
 chargeSound: chargeVela
 shootCone: 5
 shoot: {
-  firstShotDelay: 40
+  firstShotDelay: 45
 }
 bullet: {
 type: BasicBulletType
@@ -354,6 +354,18 @@ type: BasicBulletType
     pierceCap: 100
     hittable: true
     absorbable: true
+    fragSpread: 5
+    fragBullets: 5
+    fragBullet: {
+    type: LiquidBulletType
+    liquid: darkheartium-liquid
+    damage: 50
+    lifetime: 10
+    speed: 6.25
+    status: darkhearts-curse
+    statusDuration: 640
+    puddles: 2
+    }
     chargeEffect: {
       type: multiEffect
       effects: [
