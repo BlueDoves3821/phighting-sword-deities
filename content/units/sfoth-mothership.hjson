@@ -8,9 +8,9 @@ description: '''
 The core unit of the sfoth core, can also be constructed, it's excellent, anything else?
 '''
 template: ErekirUnitType
-health: 65000
+health: 80000
 speed: 4.25
-armor: 20
+armor: 40
 accel: 0.08
 drag: 0.04
 hitSize: 60
@@ -22,7 +22,7 @@ mineFloor: true
 mineSpeed: 150
 mineTier: 100
 mineWalls: true
-itemCapacity: 7500
+itemCapacity: 8000
 mineItems: []
 fallSpeed: 0.005
 immunities: [windforces-disarmerment, darkhearts-curse, disarmed]
@@ -59,7 +59,7 @@ abilities:[
 	rotate: 45
 	radius: 240
 	regen: 20
-	max: 13500
+	max: 35000
 	cooldown: 480
  }
  {
@@ -410,6 +410,38 @@ type: MultiEffect
     }
 ]
 }
+}
+}
+    {
+        rotate: false
+        mirror: false
+        reload: 5
+        recoil: 0
+        shootSound: shootSalvo
+        ejectEffect: casing2
+        shootEffect: shoot
+        layerOffset: 0.001
+        x: -13
+        y: 19
+        heatColor: ab34000ff
+        
+    bullet: {
+    type: BasicBulletType
+    damage: 200
+    shieldDamageMultiplier: 50
+    backColor: 929EAE
+    frontColor: 929EAE
+    smokeEffect: heatReactorSmoke
+    speed: 6
+    height: 15
+    width: 10
+    lifetime: 480
+    homingPower: 0.1
+    pierce: true
+    pierceCap: 35
+    knockback: 10
+    status: windforces-disarmerment
+    statusDuration: 6000
 }
 }
 ]
