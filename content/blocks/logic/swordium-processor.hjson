@@ -1,0 +1,18 @@
+type: LogicBlock
+name: "[#ff5959]Swordium []Processor"
+description: "A simple logic processor made out of [#ff5959]swordium[], can be used to control units, factories & other things."
+instructionsPerTick: 4
+size: 1
+health: 150
+requirements: [
+	swordium/20
+]
+range: 64
+	research: {
+	parent: swordium-message-block
+ requirements: [
+	swordium/20
+]
+
+	}
+category: logic
