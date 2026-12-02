@@ -9,7 +9,7 @@ This mod is considered to be unfair due to it's multiplanetary construction feat
 but then again, play it your own way, however you want!
 
 ## What's Next With PHIGHTING! SWORD DEITIES
-- Major updates will be temporarily paused for now, very minor updates, which either adds a new block or modifies an existing block, may be more frequent for the time being, or sometimes none at all, sorry about that!
+- Major updates will be temporarily paused for now, very minor updates, which either adds a new block or modifies an existing block, may be more frequent for the time being, or sometimes none at all, and to that, i'm sorry about it!
 
 ### Information About This Mod
 PHIGHTING! SWORD DEITES Is a mindustry mod made by BlueDoves3821.
