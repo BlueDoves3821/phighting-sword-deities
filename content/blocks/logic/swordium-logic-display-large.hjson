@@ -1,0 +1,15 @@
+type: logicDisplay
+name: "[#ff5959]Swordium []Logic Display"
+description: Displays images given by processors.
+size: 6
+displaySize: 176
+requirements: [
+	swordium/100
+]
+	research: {
+	parent: swordium-logic-display
+	requirements: [
+	swordium/100
+]
+	}
+category: logic
