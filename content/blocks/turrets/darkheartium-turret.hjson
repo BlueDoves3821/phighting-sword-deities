@@ -77,7 +77,10 @@ darkheartium: {
     speed: 6.25
     status: darkhearts-curse
     statusDuration: 640
-    puddles: 2
+    puddles: 5
+    puddleLiquid: darkheartium-liquid
+		 puddleAmount: 500
+	  	puddleRange: 20
     }
     chargeEffect: {
       type: multiEffect
