@@ -1,5 +1,5 @@
 type: logicDisplay
-name: "[#ff5959]Swordium []Logic Display"
+name: "Large [#ff5959]Swordium []Logic Display"
 description: Displays images given by processors.
 size: 6
 displaySize: 176
