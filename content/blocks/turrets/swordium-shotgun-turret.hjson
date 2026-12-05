@@ -21,6 +21,10 @@ Fires 8 [#ff5959]swordium []piercing blasts that both pulls &  freezes enemies.
     amount: 0.25
   }
 }
+drawer: {
+type: DrawTurret
+basePrefix: sword-
+}
 shoot: {
     type: ShootSpread
     shots: 8

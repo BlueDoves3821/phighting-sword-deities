@@ -17,6 +17,10 @@ name: "[#c2c2c2]Ghostwalkerium []Mini Healing Turret"
     targetable: false
     priority: -1
     underBullets: true
+    drawer: {
+    type: DrawTurret
+    basePrefix: ghostwalker-
+    }
     shootY: 2
     shootType: {
     collides: true

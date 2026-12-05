@@ -24,6 +24,7 @@ soundPitchMax: 0.9
 inaccuracy: 0
 drawer: {
 type: DrawTurret
+basePrefix: dom-
 parts: [
 {
 suffix: "-barrel"

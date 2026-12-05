@@ -30,6 +30,7 @@ coolant: {
 coolantMultiplier: 3
 drawer: {
 type: DrawTurret
+basePrefix: sword-
 parts: [
 {
 suffix: "-sword"

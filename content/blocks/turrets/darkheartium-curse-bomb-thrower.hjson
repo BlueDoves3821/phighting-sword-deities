@@ -19,6 +19,7 @@ shake: 2
 size: 3
 drawer: {
 type: DrawTurret
+basePrefix: darkheart-
 parts: [
 {
 suffix: "-payload"

@@ -37,6 +37,10 @@ shootEffect: {
         }
     ]
 }
+drawer: {
+type: DrawTurret
+basePrefix: venomshank-
+}
 smokeEffect: shootSmokeTitan
 loopSound: beamLustre
 shootSound: shootArtillerySapBig

@@ -19,6 +19,10 @@ shake: 2
 size: 3
 shootCone: 5
 rotateSpeed: 7
+drawer: {
+type: DrawTurret
+basePrefix: windforce-
+}
 
 shoot: {
     type: ShootSpread

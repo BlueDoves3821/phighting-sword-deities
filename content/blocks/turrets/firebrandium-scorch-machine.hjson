@@ -22,6 +22,10 @@ loopSound: none
 ammoPerShot: 1
 shootY: 0
 recoil: 0
+drawer: {
+type: DrawTurret
+basePrefix: firebrand-
+}
 shoot: {
     type: ShootSpread
     shots: 40

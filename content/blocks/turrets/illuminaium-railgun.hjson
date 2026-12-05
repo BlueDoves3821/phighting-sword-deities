@@ -32,6 +32,7 @@ firstShotDelay: 90
 }
 drawer: {
 type: DrawTurret
+basePrefix: illumina-
 parts: [
 {
 suffix: "-barrel"

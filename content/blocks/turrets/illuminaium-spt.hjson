@@ -22,6 +22,10 @@ shake: 15
 recoil: 0
 timerTarget: 0
 shootY: 14
+drawer: {
+type: DrawTurret
+basePrefix: illumina-
+}
 consumes: {
   power: 2.5
   items: [

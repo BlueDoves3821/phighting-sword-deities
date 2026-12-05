@@ -10,6 +10,10 @@ Rains down [#70AC30]darkheartium []liquid, can spread to any water-containing bu
 details: '''
 this could go "well" with a water turret...
 '''
+drawer: {
+type: DrawTurret
+basePrefix: darkheart-
+}
 hasShadow: false
 category: turret
 range: 960

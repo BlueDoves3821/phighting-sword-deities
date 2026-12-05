@@ -10,6 +10,10 @@ Sprays units with the [#70AC30]darkheartium []liquid, can spread to any water-co
 details: '''
 highly recommended to build the turret setup far from any important buildings, because remember: it can't identify friend or foe.
 '''
+drawer: {
+type: DrawTurret
+basePrefix: darkheart-
+}
 hasShadow: false
 category: turret
 range: 975

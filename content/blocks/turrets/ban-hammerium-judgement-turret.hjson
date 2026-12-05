@@ -35,6 +35,7 @@ details: '''
     }
     drawer: {
     type: DrawTurret
+    basePrefix: ban-hammer-
     parts: [
     {
     suffix: "-cooldown"

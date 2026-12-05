@@ -15,6 +15,10 @@ Accelerates a [#ff5959]swordium []projectile to extreme speeds, the sheer veloci
   soundPitchMin: 1
   soundPitchMax: 1
   targetAir: false
+  drawer: {
+  type: DrawTurret
+  basePrefix: sword-
+}
   requirements: [
 swordium/450
 ]

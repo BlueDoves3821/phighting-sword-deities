@@ -16,6 +16,10 @@ AmmoPerShot: 5
 shootSound: shootSalvo
 shootShake: 1
 inaccuracy: 1
+drawer: {
+type: DrawTurret
+basePrefix: windforce-
+}
 
 shoot: {
     type: ShootSpread

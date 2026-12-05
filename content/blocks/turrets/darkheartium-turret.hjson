@@ -28,6 +28,7 @@ shoot: {
 }
 drawer: {
 type: DrawTurret
+basePrefix: darkheart-
 parts: [
 {
 suffix: "-barrel"

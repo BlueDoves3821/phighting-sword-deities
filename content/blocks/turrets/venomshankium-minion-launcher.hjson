@@ -17,6 +17,10 @@ loopSound: none
 shootSound: shootSmite
 targetGround: false
 targetAir: false
+drawer: {
+type: DrawTurret
+basePrefix: venomshank-
+}
 
 destroyBulletSameTeam: true
 destroyBullet: {

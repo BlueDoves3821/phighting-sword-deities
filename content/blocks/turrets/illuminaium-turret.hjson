@@ -19,6 +19,7 @@ shootShake: 4
 inaccuracy: 0
 drawer: {
 type: DrawTurret
+basePrefix: illumina-
 parts: [
 {
 suffix: "-barrel"

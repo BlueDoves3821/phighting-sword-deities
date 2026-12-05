@@ -18,6 +18,10 @@ Fires a hit-scanning projectile, applies freezing status to enemies, can optiona
 	rotateSpeed: 3
 	shootSound: shootForeshadow
  shootY: 9
+drawer: {
+type: DrawTurret
+basePrefix: icedagger-
+}
 
 	ammoTypes:	{
 	icedaggerium: {

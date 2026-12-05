@@ -12,6 +12,10 @@ shootCone: 15
 shootSound: shootFlame
 loopSound: none
 ammoPerShot: 2
+drawer: {
+type: DrawTurret
+basePrefix: firebrand-
+}
 ammoTypes: {
   firebrandium: {
     type: BasicBulletType

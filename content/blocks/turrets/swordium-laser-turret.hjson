@@ -42,6 +42,7 @@ consumes: {
 }
 drawer: {
 type: DrawTurret
+basePrefix: sword-
 parts: [
 {
 type: RegionPart

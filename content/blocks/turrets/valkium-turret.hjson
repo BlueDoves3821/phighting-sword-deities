@@ -27,6 +27,10 @@ consumes: {
     amount: 0.25
   }
 }
+drawer: {
+type: DrawTurret
+basePrefix: valk-
+}
 ammoTypes: {
     valkium: {
   type: BasicBulletType

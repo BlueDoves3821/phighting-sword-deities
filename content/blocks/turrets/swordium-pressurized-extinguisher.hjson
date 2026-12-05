@@ -23,6 +23,10 @@ inaccuracy: 17
 velocityRnd: 0.2
 shootCone: 25
 shootY: 4.5
+drawer: {
+type: DrawTurret
+basePrefix: sword-
+}
 shoot: {
   shots: 9
 }

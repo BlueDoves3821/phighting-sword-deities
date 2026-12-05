@@ -21,6 +21,10 @@ shootSound: illuminaium-weapon-shotgun-shoot
 shootShake: 4
 shootY: 0
 inaccuracy: 2
+drawer: {
+type: DrawTurret
+basePrefix: illumina-
+}
 
 liquidCapacity: 500
 coolEffect: vapor
