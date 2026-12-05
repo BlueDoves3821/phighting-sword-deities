@@ -1,6 +1,6 @@
 {
   type: mech
-  description: "[#A4C360]Venomshankium's []minion, can only attack via melee."
+  description: "A melee-attacking minion, cannot be commanded, but can be controlled, dies off after 5 minutes after spawning."
   name: "[#A4C360]Venomshankium's []Minion"
   speed: 0.8
   envDisabled: 0
@@ -35,7 +35,7 @@
     bullet: {
       type: BasicBulletType
       speed: 10
-      damage: 65
+      damage: 60
       lifetime: 4
       width: 0
       height: 0
@@ -44,6 +44,24 @@
       shootEffect: none
       smokeEffect: none
      }
+    }
+// Added a "death timer" to the minion in an effort to prevent lag due to the amount of minions left over with nothing to attack after capturing the sector.
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 25200
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
     }
   ]
   research: {
