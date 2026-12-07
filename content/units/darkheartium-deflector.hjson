@@ -7,7 +7,7 @@ uses it's near-indestructable shield to deflect most projectiles, cannot deflect
 '''
 envDisabled: 0
 hidden: false
-health: 650
+health: 850
 speed: 7
 rotateSpeed: 5
 hitSize: 20
@@ -31,13 +31,13 @@ abilities: [
   y: 0
   radius: 110
   max: 1e+04
-  regen: 800
+  regen: 500
   cooldown: 1
   width: 10
   angle: 365
   color: A6FF47
   whenShooting: false
-  chanceDeflect: 5
+  chanceDeflect: 10
  }
  {
 	type: ForceFieldAbility
@@ -45,11 +45,12 @@ abilities: [
 	sides: 20
 	rotate: 45
 	radius: 105
-	regen: 800
+	regen: 500
 	max: 1e+04
 	cooldown: 1
- 
  }
+]
+weapons: [
 ]
 research: {
     parent: darkheartium-walker
