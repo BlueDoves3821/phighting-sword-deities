@@ -34,20 +34,37 @@ shoot: {
 }
  ammoTypes: {
     firebrandium: {
+    type: BasicBulletType
+    width: 16
+    height: 16
+    backColor: ffa166
+    frontColor: ffa166
+    ammoMultiplier: 1
+    damage: 50
+    lifetime: 100
+    speed: 10
+    drag: 0.05
+    status: melting
+    pierce: true
+    pierceCap: 10
+    pierceBuilding: true
+    intervalBullets: 1
+    bulletInterval: 0.75
+    intervalRandomSpread: 30
+    intervalSpread: 50
+    intervalBullet: {
     type: fireBulletType
     lifetime: 180
     speed: 7
-    damage: 50
+    damage: 0
     radius: 4
     velMin: 5
     velMax: 20
     absorbable: false
-    pierce: true
-    pierceCap: 10
-    pierceBuilding: true
     status: burning
     despawnEffect: none
      }
+    }
    }
 liquidCapacity: 500
 coolantMultiplier: 2.4
