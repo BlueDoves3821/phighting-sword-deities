@@ -68,10 +68,16 @@ Because PHIGHTING! SWORD DEITIES has it's own tech tree, whether if it's erekir,
 
 _**researching PHIGHTING! SWORD DEITIES requires the materials to be on serpulo.**_
 
+## ADD-ONS
+Currently, there's 2 add-ons for PHIGHTING! SWORD DEITIES.
+- [Swordium Assisters](https://github.com/BlueDoves3821/sword-deities-swordium-assisters)
+- [CMF Zombies](https://github.com/BlueDoves3821/sword-deities-cmf-zombies)
+
+Swordium Assisters allows you to create assisters that give positive status effects on allies, while CMF Zombies lets you create 9 types of zombies.
+
 ## Closing Thoughts
 Because this mod is being worked on by a single user, updates are prone to be slow.
 Tweaks may happen from time to time.
 One new content may be added every couple of days, but sometimes it'll be weeks.
-There's also a stand-alone add-on for this mod called ["Swordium Assisters"](https://github.com/BlueDoves3821/sword-deities-swordium-assisters)
-which had to be seperated due to concerns of being too op if included in the mod.
-And tbh, i did not expect this mod to gain a bit of traction, so uh, thank you. - BlueDoves3821.
+
+And to be honest, i did not expect this mod to gain a bit of traction, so uh, thank you for playing this mod. - BlueDoves3821.
