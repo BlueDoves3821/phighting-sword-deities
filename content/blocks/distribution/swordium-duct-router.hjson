@@ -1,0 +1,17 @@
+type: DuctRouter
+name: "[#ff5959]Swordium[] Duct Router"
+description: "A router that doubles as an item sorter, only accepts items from the back side."
+regionRotated1: 1
+size: 1
+health: 85
+speed: 0.01
+requirements: [
+  swordium/5
+]
+category: distribution
+research: {
+  parent: swordium-router
+requirements: [
+  swordium/5
+]
+}
