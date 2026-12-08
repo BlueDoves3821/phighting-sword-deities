@@ -4,7 +4,7 @@
 '''
 
   description: '''
-Core unit of the [#70ac30]darkheartium []core, applies [#70AC30]darkheart's []curse to units who touches/crosses the shield.
+Core unit of the [#70ac30]darkheartium []core, applies [#70AC30]darkheart's []curse to units who touches/crosses the shield, deploys arc shield systems every 30 seconds.
 '''
   envDisabled: 0
   hidden: false
@@ -81,6 +81,14 @@ abilities:[
   radScale: 4
   radAmountScale: 1
  }
+ {
+  type: UnitSpawnAbility
+  layerOffset: -1
+  unit: darkheartium-arc-shield-system
+  spawnTime: 1800
+  spawnX: 0
+  spawnY: 0
+  }
 ]
 
 weapons: [

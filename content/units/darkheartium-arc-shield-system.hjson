@@ -1,0 +1,70 @@
+template: UnitType
+name: "[#70AC30]Darkheartium []Arc Shield System"
+description: '''
+A temporary stationary unit, deployed with an arc shield that deflects bullets, along with a weak energy field ability, which zaps units, applying [#70ac30]darkheart's[] curse, cannot be controlled, self-destructs 5 minutes after deployment.
+'''
+playerControllable: false
+speed: 0
+health: 500
+armor: 5
+rotateShoot: false
+rotateSpeed:0
+hitSize: 8
+range: 0
+loopSound: loopCircuit
+immunities: [darkhearts-curse]
+abilities:[
+ {
+  type: EnergyFieldAbility
+  damage: 20
+  reload: 60
+  range: 30
+  effectRadius: 0.1
+  damageEffect: chainLightning
+  status: darkhearts-curse
+  statusDuration: 600
+  color: 70AC30
+  maxTargets: 100
+  healPercent: 0
+ }
+ {
+  type:ShieldArcAbility
+  y: 0
+  radius: 30
+  max: 2500
+  regen: 1
+  cooldown: 480
+  width: 3
+  angle: 365
+  color: A6FF47
+  whenShooting: false
+  chanceDeflect: 7.5
+ }
+ {
+  type: LiquidExplodeAbility
+  liquid: darkheartium-liquid
+  amount: 75
+  radScale: 0.5
+  radAmountScale: 1
+ }
+]
+weapons: [
+    {
+     reload: 60
+        x: 0
+        y: 0
+        mirror: false
+        shootSound: none
+        alwaysShooting: true
+        shoot: {
+        firstShotDelay: 18000
+        }
+            bullet: {
+            type: BulletType
+            instantDisappear: true
+            damage: 0
+            killShooter: true
+    }
+    }
+]
+alwaysUnlocked: true
