@@ -1,7 +1,7 @@
 template: UnitType
 name: "[#70AC30]Darkheartium []Arc Shield System"
 description: '''
-A temporary stationary unit, deployed with an arc shield that deflects bullets, along with a weak energy field ability, which zaps units, applying [#70ac30]darkheart's[] curse, cannot be controlled, self-destructs 5 minutes after deployment.
+A temporary stationary unit, deployed with an arc shield that deflects bullets, along with a weak energy field ability, which zaps units, applying [#70ac30]darkheart's[] curse, cannot be controlled, can be picked up by payload units, spills a bit of [#70ac30]darkheartium[] liquid on death, self-destructs 5 minutes after deployment.
 '''
 playerControllable: false
 speed: 0
@@ -53,17 +53,79 @@ weapons: [
      reload: 60
         x: 0
         y: 0
+        shootY: 0
         mirror: false
         shootSound: none
         alwaysShooting: true
         shoot: {
         firstShotDelay: 18000
         }
+        shootSound: dbc-shoot
+        soundPitchMin: 1
+        soundPitchMax: 1
             bullet: {
             type: BulletType
             instantDisappear: true
             damage: 0
             killShooter: true
+            despawnEffect: {
+            type: ExplosionEffect
+            smokeColor: 5B5B5B80
+            smokeRad: 90
+            smokes: 48
+            smokeSize: 2
+            smokeSizeBase: 0
+            sparkColor: 70AC3080
+            sparkLen: 5
+            sparkRad: 40
+            sparks: 25
+            sparkStroke: 4
+            waveColor: 70AC30
+            waveLife: 120
+            waveRad: 110
+            lifetime: 360
+            }
+chargeEffect: {
+type: MultiEffect
+    effects: [
+{
+    type: ParticleEffect
+    particles: 1
+    sizeFrom: 0
+    sizeTo: 10
+    length: 0
+    lifetime: 400
+    colorFrom: A6FF4700
+    colorTo: 70AC30FF
+    cone: 360
+    startDelay: 17600
+	}
+    {
+    type: ParticleEffect
+    particles: 1
+    sizeFrom: 1
+    sizeTo: 15
+    length: 0
+    spin: -1
+    layer: 109
+    lifetime: 400
+    region: large-bomb-back
+    colorFrom: A6FF4700
+    colorTo: 70AC30FF
+    startDelay: 17600
+    }
+{
+type: SoundEffect
+sound: dbc-charge
+maxPitch: 1
+minPitch: 1
+minVolume: 1
+maxVolume: 1
+effect: none
+startDelay: 17600
+}
+]
+}
     }
     }
 ]
