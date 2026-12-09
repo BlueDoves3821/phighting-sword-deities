@@ -17,7 +17,7 @@ also applies [#70AC30]darkheart's []curse to units caught in the blast.
   legLength: 22
   legSpeed: 0.5
   legExtension: -3
-  legMoveSpace: 2
+  legMoveSpace: 1
   rotateSpeed: 5
   speed: 0.7
   accel: 0.4
@@ -67,13 +67,12 @@ weapons: [
         name: dbc-explosion
         x: 0
         y: 0
+        shootY: 0
         reload: 1
         ignoreRotation: true
         shootCone: 360
         shootSound: dbc-shoot
         chargeSound: dbc-charge
-        shootSoundVolume: 3
-        chargeSoundVolume: 3
         soundPitchMin: 1
         soundPitchMax: 1
         shake: 200
@@ -170,6 +169,7 @@ type: MultiEffect
     colorTo: 70AC30FF
     sizeFrom: 0
     sizeTo: 3
+    region: circle-shadow
       }
     {
     type: ParticleEffect
