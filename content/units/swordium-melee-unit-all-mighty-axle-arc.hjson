@@ -72,19 +72,22 @@ bullet: {
 {
 name: smu-sword-amaa
 reload: 600
-x: 10.5
-y: 12
+x: 0
+y: 0
+shootX: 10.5
+shootY: 12
 mirror: false
 rotate: false
 inaccuracy: 0
 useAmmo: false
 top: false
-shootSound: all-mighty-axle-arc-throw
+shootSound: all-mightly-axle-arc-throw
 soundPitchMin: 1
 soundPitchMax: 1
 recoil: 0
 bullet: {
 shootEffect: none
+// there was supposed to be a sfx for when the amaa's recharged, but maybe i'll work on it later.
 spawnUnit: swordium-all-mighty-axle-arc-thrower-sword-projectile
 }
 }
