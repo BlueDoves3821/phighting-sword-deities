@@ -87,7 +87,7 @@ soundPitchMax: 1
 recoil: 0
 bullet: {
 shootEffect: none
-// there was supposed to be a sfx for when the amaa's recharged, but maybe i'll work on it later.
+// after testing the sfx in multiple ways, unfortunately, it had to be scrapped due to it either having the sfx play at source of the shot, not the unit, or the sfx would spam when you keep firing.
 spawnUnit: swordium-all-mighty-axle-arc-thrower-sword-projectile
 }
 }
