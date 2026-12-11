@@ -3,7 +3,7 @@ description: '''
 A coolant made by mixing [#97CCE1]icedaggerium []with water.
 '''
 color: 97CCE1
-viscosity: 0.5
+viscosity: 0.65
 temperature: 0.1
 heatCapacity: 4
 research: icedaggerium
