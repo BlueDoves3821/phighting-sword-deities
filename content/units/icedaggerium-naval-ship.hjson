@@ -83,6 +83,7 @@ bullet: {
     statusDuration: 640
     collidesTeam: true
     healPercent: 0.1
+    puddleSize: 16
 }
 }
 }
