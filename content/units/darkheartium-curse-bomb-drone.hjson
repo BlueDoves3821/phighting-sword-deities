@@ -1,0 +1,194 @@
+// Originally was going to be created via deployment turret, but was scrapped in favor of it being created via sfoth unit factory.
+type: flying
+name: "[#70AC30]Darkheartium[] Curse Bomb Drone"
+description: '''
+Drops [#70ac30]darkheartium[] curse bombs onto buildings & ground units, can be controlled, but cannot be commanded.
+'''
+template: ErekirUnitType
+envDisabled: 0
+hidden: false
+flying: true
+speed: 3.5
+drag: 0.03
+accel: 0.1
+lowAltitude: true
+hitSize: 16
+rotateSpeed: 5
+useUnitCap: false
+health: 2000
+armor: 25
+autoFindTarget: true
+circleTarget: true
+faceTarget: false
+targetAir: false
+targetUnderBlocks: false
+defaultController: FlyingAI
+moveSound: loopThruster
+moveSoundVolume: 0.25
+moveSoundPitchMin: 0.5
+moveSoundPitchMax: 1
+drawCell: true
+engineColor: 70AC30
+engineOffset: 10
+engineSize: 3
+fogRadius: 6
+range: 5
+targetFlags: [
+    core,
+    factory,
+    generator,
+    turret
+]
+immunities: [darkhearts-curse]
+abilities:[
+ {
+  type:ShieldArcAbility
+  y: 0
+  radius: 20
+  max: 1500
+  regen: 5
+  cooldown: 480
+  width: 3
+  angle: 360
+  color: A6FF47
+  whenShooting: false
+  chanceDeflect: 3
+  pushUnits: false
+ }
+ {
+    type: RegenAbility
+    percentAmount: 0.2
+ }
+ {
+  type: LiquidExplodeAbility
+  liquid: darkheartium-liquid
+  amount: 200
+  radScale: 2.5
+  radAmountScale: 1
+ }
+]
+weapons: [
+    {
+      x: 0
+      y: 0
+      shootY: -0.5
+      recoil: 0
+      mirror: false
+      reload: 480
+      ignoreRotation: true
+      shootCone: 360
+      shootSound: shootQuad
+    parts: [
+      {
+type: RegionPart
+// yes, i'm re-using a sprite for this drone.
+name: sword-deities-mod-darkheartium-curse-bomb-thrower-payload
+layer: 85
+progress: reload
+x: 0
+y: 0
+color: ffffff
+colorTo: ffffff00
+under: true
+outline: false
+      }
+    ]
+      bullet: {
+      type: BombBulletType
+      killShooter: false
+      frontColor: 00000000
+      backColor: 00000000
+      parts: [
+      {
+        type: RegionPart
+        name: sword-deities-mod-darkheartium-curse-bomb-thrower-payload
+        layer: 85
+        outline: false
+        progress: life
+        moveRot: 90
+        growX: -0.25
+        growY: -0.25
+      }
+    ]
+    absorbable: false
+    damage: 0
+    splashDamage: 0
+    splashDamageRadius: 0
+    lifetime: 70
+    speed: 0
+    shootEffect: none
+    smokeEffect: none
+    despawnSound: none
+    hitSound: none
+    keepVelocity: false
+    fragBullets: 1
+    fragBullet: {
+type: MissileBulletType
+absorbable: false
+splashDamageRadius: 100
+splashDamage: 7000
+splashDamagePierce: true
+damage: 0
+collides: false
+status: darkhearts-curse
+statusDuration: 2400
+instantDisappear: true
+despawnEffect: {
+type: MultiEffect
+effects: [
+ {
+  type: ExplosionEffect
+  smokeColor: 5B5B5B80
+  smokeRad: 90
+  smokes: 48
+  smokeSize: 9
+  smokeSizeBase: 0
+  sparkColor: 70AC3080
+  sparkLen: 12
+  sparkRad: 90
+  sparks: 80
+  sparkStroke: 4
+  waveColor: 70AC30
+  waveLife: 120
+  waveRad: 110
+  lifetime: 240
+        }
+        {
+            type: WaveEffect
+            sizeFrom: 100
+            sizeTo: 300
+            strokeFrom: 2
+            strokeTo: 0
+            interp: exp5Out
+            lifetime: 120
+            colorFrom: A6FF47C2
+            colorTo: 70AC3000
+        }
+        {
+            type: ParticleEffect
+            length: 0
+            sizeFrom: 100
+            sizeTo: 100
+            colorFrom: A6FF47C2
+            colorTo: 70AC3000
+            lifetime: 180
+            particles: 1
+}
+]
+}
+fragBullets: 1
+fragBullet: {
+spawnUnit: darkheartium-curse-bomb-liquid-explosion
+}
+}
+}
+}
+]
+research: {
+    parent: darkheartium-walker
+    requirements: [
+swordium/400
+darkheartium/400
+]
+objectives: ["darkheartium-curse-bomb"]
+}
