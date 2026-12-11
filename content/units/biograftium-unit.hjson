@@ -25,6 +25,11 @@ canBoost: false
 drawCell: true
 hitSize: 9
 defaultController: HugAI
+targetFlags: [
+    core,
+    factory,
+    generator
+]
 useUnitCap: false
 health: 100
 flying: false

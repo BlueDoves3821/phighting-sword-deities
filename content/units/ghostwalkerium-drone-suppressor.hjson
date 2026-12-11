@@ -13,12 +13,17 @@ rotateSpeed: 5
 hitSize: 9
 flying: true
 targetable: false
-defaultController: SuicideAI
+defaultController: FlyingAI
 engineSize: 0
 moveSound: loopThruster
 moveSoundVolume: 0.25
 moveSoundPitchMin: 0.5
 moveSoundPitchMax: 1.25
+targetFlags: [
+    core,
+    factory,
+    generator
+]
 engineColor: C2C2C2
 engines: [
   {

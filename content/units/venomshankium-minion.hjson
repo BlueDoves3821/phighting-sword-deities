@@ -10,6 +10,11 @@
   rotateSpeed: 7
   drownTimeMultiplier: 6
   immunities: []
+  targetFlags: [
+    core,
+    factory,
+    generator
+]
   defaultController: HugAI
   drawCell: false
   useUnitCap: false
