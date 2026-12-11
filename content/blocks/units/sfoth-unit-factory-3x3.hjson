@@ -26,6 +26,14 @@ swordium/100
     ]
  }
    {
+    unit: darkheartium-curse-bomb-drone
+    time: 3600
+    requirements: [
+darkheartium/400
+swordium/400
+    ]
+ }
+   {
     unit: darkheartium-deflector
     time: 2400
     requirements: [
