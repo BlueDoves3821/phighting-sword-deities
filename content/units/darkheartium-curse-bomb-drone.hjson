@@ -2,7 +2,7 @@
 type: flying
 name: "[#70AC30]Darkheartium[] Curse Bomb Drone"
 description: '''
-Drops [#70ac30]darkheartium[] curse bombs onto buildings & ground units, can be controlled, but cannot be commanded.
+Drops [#70ac30]darkheartium[] curse bombs onto buildings & ground units, equiped with a point defense weapon that fires at bullets, can be controlled, but cannot be commanded.
 '''
 template: ErekirUnitType
 envDisabled: 0
@@ -29,7 +29,7 @@ moveSoundPitchMin: 0.5
 moveSoundPitchMax: 1
 drawCell: true
 engineColor: 70AC30
-engineOffset: 10
+engineOffset: 11
 engineSize: 3
 fogRadius: 6
 range: 5
@@ -183,6 +183,58 @@ spawnUnit: darkheartium-curse-bomb-liquid-explosion
 }
 }
 }
+    {
+      name: dcbd-pdw-t
+      type: PointDefenseWeapon
+      reload: 1
+      shootCone: 15
+      mirror: false
+      top: false
+      targetInterval: 1
+      targetSwitchInterval: 1
+      rotate: true
+      controllable: false
+      autoTarget: true
+      x: 0
+      y: 6
+      shootX: 0
+      shootY: 0
+      layerOffset: -0.01
+      shootSound: shootLaser
+      bullet:
+      {
+        shootEffect: sparkShoot
+        hitEffect: pointHit
+        damage: 50
+        maxRange: 200
+      }
+    }
+    {
+      name: dcbd-pdw-b
+      type: PointDefenseWeapon
+      reload: 1
+      shootCone: 15
+      mirror: false
+      top: false
+      targetInterval: 1
+      targetSwitchInterval: 1
+      rotate: true
+      controllable: false
+      autoTarget: true
+      x: 0
+      y: -5
+      shootX: 0
+      shootY: 0
+      layerOffset: -0.01
+      shootSound: shootLaser
+      bullet:
+      {
+        shootEffect: sparkShoot
+        hitEffect: pointHit
+        damage: 50
+        maxRange: 200
+      }
+    }
 ]
 research: {
     parent: darkheartium-walker
