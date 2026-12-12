@@ -1,0 +1,39 @@
+name: '''
+SFOTH Crate
+'''
+description: '''
+A crate that uses all the sword deity materials for it's construction, slightly explosive, but it cannot be auto-targeted.
+'''
+type: StorageBlock
+itemCapacity: 5000
+size: 1
+category: effect
+health: 900
+armor: 5
+baseExplosiveness: 5
+priority: -1
+targetable: false
+underBullets: true
+	requirements: [
+  darkheartium/20
+  firebrandium/20
+  ghostwalkerium/20
+  icedaggerium/20
+	 illuminaium/20
+  swordium/20
+  venomshankium/20
+  windforceium/20
+	]
+  research: {
+    parent: sfoth-factory
+    requirements: [
+  darkheartium/20
+  firebrandium/20
+  ghostwalkerium/20
+  icedaggerium/20
+	 illuminaium/20
+  swordium/20
+  venomshankium/20
+  windforceium/20
+]
+}
