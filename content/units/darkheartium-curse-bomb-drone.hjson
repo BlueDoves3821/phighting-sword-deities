@@ -2,7 +2,8 @@
 type: flying
 name: "[#70AC30]Darkheartium[] Curse Bomb Drone"
 description: '''
-Drops [#70ac30]darkheartium[] curse bombs onto buildings & ground units, equiped with a point defense weapon that fires at bullets, can be controlled, but cannot be commanded.
+Drops [#70ac30]darkheartium[] curse bombs onto buildings & ground units,
+equipped with a point defense weapon that fires at bullets, can be controlled, but cannot be commanded.
 '''
 template: ErekirUnitType
 envDisabled: 0
