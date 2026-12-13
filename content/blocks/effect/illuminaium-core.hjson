@@ -3,7 +3,10 @@ name: '''
 [#E2BAF5]Illiuminaium []Core
 '''
 description: '''
-A large core made with [#ff5959]swordium []& [#e2baf5]illuminaium[], has a large ship to go along with it.
+A large core made with [#ff5959]swordium []& [#e2baf5]illuminaium[], can also function like battery, has a large ship to go along with it.
+'''
+details: '''
+Warning: Due to the core's battery feature, it's vulnerable to EMP weapons, make sure to properly protect it!
 '''
 health: 35100
 armor: 50
@@ -24,6 +27,12 @@ swordium/2000
 illuminaium/2000
 ]
 }
+consumes: {
+  powerBuffered: 600000
+}
+hasPower: true
+outputsPower: true
+conductivePower: true
 destroyBullet: {
 type: MissileBulletType
 splashDamageRadius: 720
