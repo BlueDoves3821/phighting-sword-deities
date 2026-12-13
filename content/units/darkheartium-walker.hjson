@@ -32,7 +32,7 @@ Uses a "donut" shield design, applies [#70AC30]darkheart's []curse to units who 
   buildSpeed: 5
   buildRange: 750
   stepSound: darkheartium-unit-step
-  stepSoundPitch: 1.5
+  stepSoundPitch: 1.25
   commands: [move, enterPayload, assist, rebuild]
   immunities: [darkhearts-curse]
 abilities:[
