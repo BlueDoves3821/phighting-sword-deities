@@ -1,0 +1,47 @@
+type: HeatCrafter
+name: "[#97CCE1]Icedaggerium []Melter (Heated)"
+description: '''
+Melts [#97CCE1]icedaggerium []into water by utilizing heat instead of [#861C00]firebrandium[], slightly inefficient, but useful in tight spaces.
+'''
+size: 2
+health: 400
+consumes: {
+  items: [
+    icedaggerium/1
+  ]
+}
+craftEffect: none
+ambientSound: loopMachine2
+craftTime: 20
+heatRequirement: 10
+maxEfficiency: 2
+hasHeat: true
+outputLiquids: [
+   water/1.25
+]
+drawer: [
+  {
+    type: DrawRegion
+    suffix: -bottom
+  }
+  { type: DrawLiquidTile
+    drawLiquid: water
+  }
+  DrawDefault
+  {
+  type : DrawHeatInput
+  }
+]
+liquidCapacity: 1000
+  research: {
+    parent: icedaggerium-melter
+    requirements: [
+      swordium/25
+      icedaggerium/25
+]
+}
+category: crafting
+requirements: [
+  swordium/25
+  icedaggerium/25
+]
