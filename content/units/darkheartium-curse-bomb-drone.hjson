@@ -72,7 +72,7 @@ weapons: [
     {
       x: 0
       y: 0
-      shootY: -0.5
+      shootY: -2
       recoil: 0
       mirror: false
       reload: 480
@@ -95,6 +95,21 @@ outline: false
       }
     ]
       bullet: {
+   type: SapBulletType
+   status: none
+   pierce: false
+   damage: 0
+   lifetime: 0
+   length: 30
+   fragSpread: 0
+   fragRandomSpread: 0
+   fragBullets: 1
+   fragAngle: 0
+   shootEffect: none
+   smokeEffect: none
+   despawnEffect: none
+   hitEffect: none
+   fragBullet: {
       type: BombBulletType
       killShooter: false
       frontColor: 00000000
@@ -180,6 +195,7 @@ effects: [
 fragBullets: 1
 fragBullet: {
 spawnUnit: darkheartium-curse-bomb-liquid-explosion
+}
 }
 }
 }
