@@ -1,14 +1,15 @@
 type: UnitAssembler
 name: SFOTH Mothership Assembler
 description: "Constructs the sfoth mothership using buildings."
+// Changed the recipe because the old one just didn't make sense, 
 details: ''' SFOTH Mothership Recipe:
-1 [#70AC30]Darkheartium []Reactor
-2 [#861C00]Firebrandium []Scorch Machines
-5 [#C2C2C2]Ghostwalkerium []Repairers
-2 [#97CCE1]Icedaggerium []Flame Suppressant Units
-2 [#E2BAF5]Illuminaium []Turrets
-4 [#FF5959]Swordium []Walkers
-2 [#A4C360]Venomshankium []Minion Launchers
+2 [#70AC30]Darkheartium []Turrets
+3 [#861C00]Firebrandium []Ramming Vehicles
+6 [#C2C2C2]Ghostwalkerium []Repairers
+3 [#97CCE1]Icedaggerium []Flame Suppressant Units
+4 [#E2BAF5]Illuminaium []Turrets
+5 [#FF5959]Swordium []Walkers
+2 [#A4C360]Venomshankium []Beam Turrets
 2 [#929EAE]Windforceium []Disarmers
 '''
 hideDetails: false
@@ -35,13 +36,13 @@ plans: [
     type: AssemblerUnitPlan
     unit: sfoth-mothership
     requirements: [
-    sword-deities-mod-darkheartium-reactor/1
-    sword-deities-mod-firebrandium-scorch-machine/2
-    sword-deities-mod-ghostwalkerium-repairer/5
-    sword-deities-mod-icedaggerium-flame-suppressant-unit/2
-    sword-deities-mod-illuminaium-turret/2
-    sword-deities-mod-swordium-walker/4
-    sword-deities-mod-venomshankium-minion-launcher/2
+    sword-deities-mod-darkheartium-turret/2
+    sword-deities-mod-firebrandium-ramming-vehicle/2
+    sword-deities-mod-ghostwalkerium-repairer/6
+    sword-deities-mod-icedaggerium-flame-suppressant-unit/3
+    sword-deities-mod-illuminaium-turret/4
+    sword-deities-mod-swordium-walker/5
+    sword-deities-mod-venomshankium-beam-turret/2
     sword-deities-mod-windforceium-disarmer/2
     ]
     time: 14400
