@@ -30,6 +30,7 @@ buildRange: 1500
 buildSpeed: 150
 loopSound: loopHover2
 loopSoundVolume: 1
+fogRadius: 40
 engineSize: 6
 engines: [
   {

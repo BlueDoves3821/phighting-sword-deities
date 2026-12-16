@@ -32,7 +32,7 @@ drawCell: true
 engineColor: 70AC30
 engineOffset: 11
 engineSize: 3
-fogRadius: 6
+fogRadius: 20
 range: 5
 targetFlags: [
     core,
