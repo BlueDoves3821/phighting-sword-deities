@@ -1,6 +1,9 @@
+// While the status effect is hidden in the databases, it's still visible in the content viewer.
 name: "[#3A3A82]Ban-Hammer's []Banned VFX"
 description: '''
-A vfx status effect for the [#3A3A82]ban-hammerium []judgement turret's kill effect.
+A vfx status effect, used when a unit is killed within the following:
+[#3A3A82]Ban-Hammerium []Judgement Turret
+[#3A3A82]Ban-Hammerium []Judgement Tank
 '''
 outline: false
 effect: none
