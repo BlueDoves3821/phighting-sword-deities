@@ -1,0 +1,34 @@
+type: HeatProducer
+name: "[#FF5959]Swordium []Omni Heater"
+description: "Creates heat omni-directionally, useful for heating multiple buildings that require it."
+size: 1
+heatOutput: 20
+drawer: {
+  type: DrawMulti
+  drawers: [
+    {
+      type: DrawDefault
+    }
+    {
+      type: DrawHeatOutput
+    }
+  ]
+}
+  consumes: {
+  power: 2
+}
+conductivePower: true
+hasItems: false
+warmupRate: 2
+requirements: [
+ swordium/50
+]
+craftEffect: none
+rotate: false
+category: crafting
+research: {
+parent: swordium-heater
+requirements: [
+  swordium/50
+]
+}
