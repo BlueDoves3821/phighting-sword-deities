@@ -3,7 +3,7 @@ name: '''
 [#C2C2C2]Ghostwalkerium []Core
 '''
 description: '''
-A core made with [#ff5959]swordium []& [#C2C2C2]ghostwalkerium[], haa a chance for enemy non-laser projectiles to miss & fly over the core unless if explicitly targeted, same health as the [#ff5959]swordium []core, but has half the armor.
+A core made with [#ff5959]swordium []& [#C2C2C2]ghostwalkerium[], has a chance for enemy non-laser projectiles to miss & fly over the core unless if explicitly targeted, same health as the [#ff5959]swordium []core, but has half the armor.
 '''
 details: '''
 Disclaimer: due to this building being a core block, enemies will still attempt to target the core, because it's hard-wired to target it.
