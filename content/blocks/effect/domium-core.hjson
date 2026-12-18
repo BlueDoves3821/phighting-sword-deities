@@ -3,9 +3,9 @@ name: '''
 [#C46BE3]Domium []Core
 '''
 description: '''
-A core made with [#ff5959]swordium []& [#C46BE3]domium[].
-[grey]along with a bit of [#861C00]firebrandium[].
- it's a support core, meant to support allies, when destroyed, it fires an aoe emp that chains on enemy power blocks/units.
+A core made with [#ff5959]swordium []& [#C46BE3]domium[],
+along with a bit of [#861C00]firebrandium[].
+[grey]it's a support core, meant to support allies, when destroyed, it fires a shotgun of emp bullets that chains on enemy power blocks/units.
 '''
 details: "An accelerator for this core is not viable."
 health: 10000
@@ -30,24 +30,40 @@ firebrandium/25
 }
 destroyBulletSameTeam: true
 destroyBullet: {
-type: EmpBulletType
-damage: 1000
+type: BulletType
+damage: 0
 instantDisappear: true
+fragBullets: 100
+fragBullet: {
+type: EmpBulletType
+reflectable: false
+hittable: false
+absorbable: false
+damage: 300
+speed: 150
+lifetime: 60
+height: 5
+width: 5
+shrinkY: 0
+shrinkX: 0
+backColor: AB5EC784
+frontColor: C46BE384
 pierce: true
-splashDamageRadius: 250
-splashDamage: 650
-splashDamagePierce: true
-pierceCap: 10
+pierceBuilding: true
+pierceCap: 20
+sprite: shell
+        
 applyEffect: "heal"
-chainEffect: "hitLaserColor"
-hitPowerEffect: "shockwave"
-hitUnits: true
-powerDamageScl: 5
+chainEffect: "chainEmp"
+hitPowerEffect: "coreBurn"
+hitUnits: false
+powerDamageScl: 1
 powerSclDecrease: 1
-radius: 250
-timeDuration: 600
-timeIncrease: 1.25
-unitDamageScl: 2.5
+radius: 30
+timeDuration: 0
+timeIncrease: 0
+unitDamageScl: 1
+}
 despawnEffect: [
      {
             type: WaveEffect

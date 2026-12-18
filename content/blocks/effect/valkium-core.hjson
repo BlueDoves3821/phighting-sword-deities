@@ -3,9 +3,9 @@ name: '''
 [#EBE161]Valkium []Core
 '''
 description: '''
-A core made with [#ff5959]swordium []& [#EBE161]valkium[].
-[grey]along with a bit of [#861C00]firebrandium[].
- it's a support core, meant to support allies, when destroyed, it heals ally blocks to 80% of the block's health.
+A core made with [#ff5959]swordium []& [#EBE161]valkium[],
+along with a bit of [#861C00]firebrandium[].
+[grey]it's a support core, meant to support allies, when destroyed, it heals ally blocks to 80% of the affected block's health within it's radius.
 '''
 details: "An accelerator for this core is not viable."
 health: 10000
