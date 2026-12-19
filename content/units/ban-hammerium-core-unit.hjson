@@ -3,7 +3,7 @@ payloadCapacity: 12000
 
 speed: 3.52
 name: "[#3A3A82]Ban-Hammerium []Core Unit"
-description: "Core unit of the [#3A3A82]ban-hammerium []core, fires an aoe attack that stuns enemies, can also pickup units/buildings.
+description: "Core unit of the [#3A3A82]ban-hammerium []core, fires an AOE attack that stuns enemies whilst applying a temporary armor that reduces damage to itself, can also pickup units/buildings.
 "
 engineSize: 0
 envDisabled: 0
@@ -15,7 +15,7 @@ mineTier: 100
 mineWalls: true
 mineSpeed: 20
 mineRange: 500
-itemCapacity: 800
+itemCapacity: 900
 mineItems: []
 buildSpeed: 20
 buildRange: 500
@@ -156,6 +156,14 @@ abilities:[
 	regen: 1.5
 	max: 17500
 	cooldown: 1
+}
+{
+type: ArmorPlateAbility
+healthMultiplier: 1
+z: 0
+color: 3A3A8266
+shineSpeed: 0.25
+drawPlate: false
 }
 ]
   alwaysUnlocked: true

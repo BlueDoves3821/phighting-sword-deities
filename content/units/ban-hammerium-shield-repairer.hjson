@@ -1,7 +1,7 @@
 type: flying
 speed: 5
 name: "[#3A3A82]Ban-Hammerium []Shield Repairer"
-description: "Repairs ally shields by a large amount, best paired with the [#3A3A82]ban-hammerium []melee tank due to their slow self-regenerating shield.
+description: "Repairs ally shields by a large amount, best paired with other [#3A3A82]ban-hammerium []units due to their slow self-regenerating shield.
 "
 engineSize: 0
 envDisabled: 0
@@ -44,7 +44,7 @@ abilities:[
     type: ShieldRegenFieldAbility
     reload: 120
     range: 50
-    amount: 750
+    amount: 950
     max: 20000
     soundVolume: 0.5
   }

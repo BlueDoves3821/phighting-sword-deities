@@ -50,6 +50,14 @@ abilities: [
   radScale: 2
   radAmountScale: 1
  }
+{
+type: ArmorPlateAbility
+healthMultiplier: 3
+z: 0
+color: 3A3A8266
+shineSpeed: 0.25
+drawPlate: false
+}
 ]
 weapons: [
 {

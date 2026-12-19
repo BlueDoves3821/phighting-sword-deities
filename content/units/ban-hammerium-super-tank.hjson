@@ -35,6 +35,14 @@ abilities: [
 	max: 100000
 	cooldown: 600
  }
+{
+type: ArmorPlateAbility
+healthMultiplier: 2
+z: 0
+color: 3A3A8266
+shineSpeed: 0.25
+drawPlate: false
+}
 ]
 weapons: [
 {

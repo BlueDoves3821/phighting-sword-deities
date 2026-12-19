@@ -1,7 +1,7 @@
 type: mech
 name: "[#3A3A82]Ban-Hammerium []Melee Tank"
 description: '''
-A [#3A3A82]ban-hammerium []unit, can only melee, has an extremely high shield health, but regenerates it slowly, is mostly resistant to knockback.
+A [#3A3A82]ban-hammerium []unit, can only melee, applies temporary armor while attcking, has an extremely high shield health, but regenerates it slowly, is mostly resistant to knockback.
 '''
 envDisabled: 0
 hidden: false
@@ -31,6 +31,14 @@ abilities: [
 	max: 20000
 	cooldown: 600
  }
+{
+type: ArmorPlateAbility
+healthMultiplier: 1.5
+z: 0
+color: 3A3A8266
+shineSpeed: 0.25
+drawPlate: false
+}
 ]
 weapons: [
 {
