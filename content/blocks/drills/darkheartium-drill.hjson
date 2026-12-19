@@ -26,14 +26,14 @@ description: "An extremely fast drill, optionally takes [#70AC30]darkheartium []
   }
 }
 requirements: [
-      swordium/50
-      darkheartium/35
+      swordium/80
+      darkheartium/80
 ]
   research: {
     parent: darkheartium-converter
     requirements: [
-      swordium/50
-      darkheartium/35
+      swordium/80
+      darkheartium/80
 ]
 }
 category: production
