@@ -77,7 +77,9 @@ Swordium Assisters allows you to create assisters that give positive status effe
 
 ## Closing Thoughts
 Because this mod is being worked on by a single user, updates are prone to be slow.
-Tweaks may happen from time to time.
-One new content may be added every couple of days, but sometimes it'll be weeks.
+
+tweaks may happen from time to time.
+
+new content may be added every couple of days, but sometimes it'll be weeks.
 
 And to be honest, i did not expect this mod to gain a bit of traction, so uh, thank you for playing this mod. - BlueDoves3821.
