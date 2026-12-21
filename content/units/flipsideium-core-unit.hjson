@@ -238,7 +238,7 @@ pierceBuilding: true
 pierceCap: 3
         
 applyEffect: "heal"
-chainEffect: "hitLaserColor"
+chainEffect: "mineImpact"
 hitPowerEffect: "shockwave"
 hitUnits: true
 powerDamageScl: 2.5
