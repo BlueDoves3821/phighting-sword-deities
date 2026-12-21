@@ -28,7 +28,7 @@ basePrefix: firebrand-
 }
 shoot: {
     type: ShootSpread
-    shots: 40
+    shots: 15
     spread: 36
     shotDelay: 0
 }

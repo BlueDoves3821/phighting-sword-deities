@@ -3,7 +3,7 @@ name: '''
 [#97CCE1]Icedaggerium []Anti-Aircraft Beam Turret
 '''
 description: '''
-Pulls in air units, dealing massive damage, high-ranged, but it's incredibly demanding, requiring power, 20 [#97CCE1]icedaggeriums []& [#97CCE1]icedaggerium []liquid to cool down the components, prioritizes stronger units.
+Pulls in air units, dealing massive damage, high-ranged, but it's incredibly demanding, requiring power, 20 [#97CCE1]icedaggerium []& [#97CCE1]icedaggerium []liquid to cool down the components, prioritizes stronger units.
 '''
   size: 4
   force: 200
