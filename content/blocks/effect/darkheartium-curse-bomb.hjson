@@ -1,11 +1,13 @@
 name: "[#70AC30]Darkheartium []Curse Bomb"
     type: PowerTurret
     description: "When an enemy unit gets close enough, it detonates itself, applying [#70ac30]darkheart's []curse to all units caught in a radius, spills [#70ac30]darkheartium []liquid after detonation, deals less damage if the bomb's destroyed instead of detonating."
-details: "keep away from any important buildings due to it's explosive nature, along with the [#70ac30]darkheartium []liquid being extremely flammable."
+details: '''
+keep away from any important buildings due to it's explosive nature, along with the [#70ac30]darkheartium []liquid being extremely flammable, any derivatives of this curse bomb has "safe mode" enabled, which does not destroy ally blocks, this does not.
+'''
     hideDetails: false
     category: effect
     size: 2
-    health: 800
+    health: 950
     armor: 100
     baseExplosiveness: 1000
     range: 100
@@ -24,7 +26,7 @@ details: "keep away from any important buildings due to it's explosive nature, a
     rotateDraw: false
     rotateDrawEditor: false
     minWarmup: 0.95
-    shootWarmupSpeed: 0.1
+    shootWarmupSpeed: 0.05
 drawer: {
 type: DrawTurret
 parts: [
