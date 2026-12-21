@@ -7,7 +7,7 @@ name: "[#70AC30]Darkheartium []Turret"
 description: '''
 Fires a homing projectile at units that slowly gets faster overtime, afflicts [#70AC30]darkheart's []curse to enemies that were hit by the projectile, cannot be both deflected by some walls & be absorbed by shields.
 '''
-hasShadow: false
+hasShadow: true
 health: 1500
 maxAmmo: 20
 category: turret

@@ -7,7 +7,7 @@ description: '''
 Sprays either water, cryofluid or [#97CCE1]icedaggerium []liquid at much higher velocities, requires power to operate,
 it can also use [#70AC30]darkheartium []liquid too, although it's not recommended to do that due to the extinguisher's inability to target units & said liquid leaks, and can only hold a quarter of the liquid.
 '''
-hasShadow: false
+hasShadow: true
 category: turret
 range: 850
 health: 820

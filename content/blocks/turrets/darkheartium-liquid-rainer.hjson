@@ -14,7 +14,7 @@ drawer: {
 type: DrawTurret
 basePrefix: darkheart-
 }
-hasShadow: false
+hasShadow: true
 category: turret
 range: 960
 shootEffect: none

@@ -15,7 +15,7 @@ Utilitizes the swords as ammo, hit-scanning.
 [grey](as well as near the turret)[]
 [#929EAE]Windforceium[]: Pushes units away whilst disarming the units for a short time.
 '''
-hasShadow: false
+hasShadow: true
 health: 1000
 maxAmmo: 50
 category: turret
