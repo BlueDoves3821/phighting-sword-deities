@@ -1,0 +1,838 @@
+type: ItemTurret
+requirements: [
+darkheartium/850
+firebrandium/850
+ghostwalkerium/850
+icedaggerium/850
+illuminaium/850
+swordium/850
+venomshankium/850
+windforceium/850
+]
+name: "SFOTH Point Turret"
+description: '''
+Utilitizes the swords as ammo, can also use [#3A3A82]ban-hammerium[], along with [#EBE161]valkium[] & [#C46BE3]domium[].
+[#3A3A82]Ban-Hammerium[]: Deals alot of damage, stuns enemies, uses more ammo per shot.
+[#70ac30]Darkheartium[]: applies [#70ac30]darkheart's[] curse to units.
+[#C46BE3]Domium[]: Upon hitting a unit, it frags into RESEMP-style projectiles.
+[#861C00]Firebrandium[]: Melts units, frags into fire projectiles.
+[#C2C2C2]Ghostwalkerium[]: Obliterates enemy shields, deals slightly more damage.
+[#97CCE1]Icedaggerium[]: Applies [#97CCE1]icedagger's[] freezing to units.
+[#E2BAF5]Illuminaium[]: Deals more damage, but uses more ammo per shot.
+[#ff5959]Swordium[]: The usual ammo for the turret, deals decent damage.
+[#EBE161]Valkium[]: Can heal ally blocks, frags into [#e2baf5]illuminaium[]-style projectiles.
+[#A4C360]Venomshankium[]: Deals slightly more damage, spawns 20 [#A4C360]venomshankium[] minions at the location of the hit.
+[#929EAE]Windforceium[]: Disarms units from using their weapons.
+'''
+health: 3000
+maxAmmo: 50
+category: turret
+range: 2800
+targetable: false
+priority: -2
+baseExplosiveness: 500
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+]
+}
+targetBlocks: true
+targetHealing: true
+smokeEffect: shootSmokeSquareBig
+shootSound: swordium-laser-shoot
+chargeSound: swordium-laser-charge
+shootY: 17
+reload: 120
+moveWhileCharging: true
+shoot: {
+  firstShotDelay: 32
+}
+rotateSpeed: 2
+recoil: 6
+shake: 3
+size: 6
+drawer: {
+type: DrawTurret
+parts: [
+{
+suffix: "-barrel"
+progress: recoil
+under: true
+moveY: -3
+}
+]
+}
+// just realized that the trail effect is NOT colorable, but i decided to work it in.
+ammoTypes: {
+ban-hammerium: {
+  type: PointBulletType
+  damage: 7200
+  lightningColor: 3a3a82
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 2500
+  splashDamage: 1000
+  splashDamageRadius: 80
+  ammoMultiplier: 4
+  speed: 100
+  absorbable: false
+status: ban-hammers-stun
+statusDuration: 2400
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: 3a3a8aFF
+colorTo: 3a3a8200
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: 3a3a82FF
+colorTo: 3a3a8200
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: 3a3a8200
+colorTo: FFFFFFFF
+}
+}
+darkheartium: {
+  type: PointBulletType
+  damage: 2000
+  lightningColor: 70AC30
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 900
+  splashDamage: 500
+  splashDamageRadius: 80
+  ammoMultiplier: 1
+  speed: 100
+  absorbable: false
+status: darkhearts-curse
+statusDuration: 2400
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: 70AC30FF
+colorTo: 70AC3000
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: 70AC30FF
+colorTo: 70AC3000
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: 70AC3000
+colorTo: FFFFFFFF
+}
+}
+domium: {
+  type: PointBulletType
+  damage: 2200
+  lightningColor: C46BE3
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 100
+  splashDamage: 600
+  splashDamageRadius: 80
+  ammoMultiplier: 1
+  speed: 100
+  absorbable: false
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: C46BE3FF
+colorTo: C46BE300
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: C46BE3FF
+colorTo: C46BE300
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: C46BE300
+colorTo: FFFFFFFF
+}
+fragBullets: 10
+fragBullet: {
+type: EmpBulletType
+damage: 200
+speed: 8
+lifetime: 150
+height: 7.5
+width: 7.5
+backColor: AB5EC7
+frontColor: C46BE3
+trailEffect: heatReactorSmoke
+trailChance: 1
+homingPower: 0.05
+pierce: true
+pierceBuilding: true
+pierceCap: 20
+        
+applyEffect: "heal"
+chainEffect: "sparkShoot"
+hitPowerEffect: "shockwave"
+hitUnits: true
+powerDamageScl: 5
+powerSclDecrease: 1.25
+radius: 120
+timeDuration: 1200
+timeIncrease: 2.5
+unitDamageScl: 1
+
+suppressionRange: 120
+suppressionDuration: 1200
+suppressionEffectChance: 50
+suppressColor: C46BE3C8
+}
+}
+firebrandium: {
+  type: PointBulletType
+  damage: 200
+  lightningColor: 861C00
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 900
+  splashDamage: 500
+  splashDamageRadius: 80
+  ammoMultiplier: 1
+  speed: 100
+  absorbable: false
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+status: melting
+statusDuration: 3000
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: 861C00FF
+colorTo: 861C0000
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: 861C00FF
+colorTo: 861C0000
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: 861C0000
+colorTo: FFFFFFFF
+}
+fragBullets: 20
+fragBullet: {
+type: fireBulletType
+    lifetime: 180
+    speed: 7
+    damage: 0
+    radius: 4
+    velMin: 5
+    velMax: 20
+    absorbable: false
+    status: burning
+    despawnEffect: none
+}
+}
+ghostwalkerium: {
+  type: PointBulletType
+  damage: 2200
+  lightningColor: C2C2C2
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 1050
+  splashDamage: 750
+  splashDamageRadius: 80
+  ammoMultiplier: 1
+  speed: 100
+  absorbable: false
+  shieldDamageMultiplier: 50
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: FFFFFFFF
+colorTo: C2C2C200
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: FFFFFFFF
+colorTo: C2C2C200
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: C2C2C200
+colorTo: FFFFFFFF
+}
+}
+icedaggerium: {
+  type: PointBulletType
+  damage: 2000
+  lightningColor: 97CCE1
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 900
+  splashDamage: 500
+  splashDamageRadius: 80
+  ammoMultiplier: 1
+  speed: 100
+  absorbable: false
+status: icedaggers-freezing
+statusDuration: 2400
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: 97CCE1FF
+colorTo: 97CCE100
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: 97CCE1FF
+colorTo: 97CCE100
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: 97CCE100
+colorTo: FFFFFFFF
+}
+}
+illuminaium: {
+  type: PointBulletType
+  damage: 4000
+  shieldDamageMultiplier: 5
+  buildingDamageMultiplier: 5
+  lightningColor: E2BAF5
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 1600
+  splashDamage: 1000
+  splashDamageRadius: 80
+  ammoMultiplier: 2
+  speed: 100
+  absorbable: false
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: E2BAF5FF
+colorTo: E2BAF500
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: E2BAF5FF
+colorTo: E2BAF500
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: E2BAF500
+colorTo: FFFFFFFF
+}
+}
+swordium: {
+  type: PointBulletType
+  damage: 2000
+  lightningColor: ff5959
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 900
+  splashDamage: 500
+  splashDamageRadius: 80
+  ammoMultiplier: 1
+  speed: 100
+  absorbable: false
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: FF5959FF
+colorTo: FF595900
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: FF5959FF
+colorTo: FF595900
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: FF595900
+colorTo: FFFFFFFF
+}
+}
+valkium: {
+  type: PointBulletType
+  damage: 2200
+  lightningColor: EBE161
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 900
+  splashDamage: 800
+  splashDamageRadius: 80
+  ammoMultiplier: 1
+  speed: 100
+  absorbable: false
+    healPercent: 40
+    collidesTeam: true
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: EBE161FF
+colorTo: EBE16100
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: EBE161FF
+colorTo: EBE16100
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: EBE16100
+colorTo: FFFFFFFF
+}
+fragBullets: 10
+fragBullet: {
+  type: BasicBulletType
+  shootEffect:{
+    type: MultiEffect
+    effects:[shootSmokeSquare, {
+    type: WaveEffect
+    colorFrom: EBE161FF
+    colorTo: B4AC4A00
+    sizeTo: 4
+    strokeFrom: 4
+    lifetime: 24
+    }
+    ]
+}
+  smokeEffect: vaporSmall
+  homingPower: 0.2
+  speed: 30
+  drag: -0.0025
+  lifetime: 480
+  trailLength: 10
+  trailWidth: 1.5
+  trailColor: EBE161
+  type: BasicBulletType
+  frontColor: ffffff
+  backColor: EBE161
+  sprite: mine-bullet
+  damage: 120
+  splashDamage: 50
+  splashDamageRadius: 26
+  hitEffect: hitBulletColor
+  despawnEffect: none
+  fragBullets: 8
+  fragSpread: 45
+  pierce: true
+  pierceCap: 5
+  knockback: 1.25
+  healPercent: 10
+  collidesTeam: true
+  healColor: EBE161
+  fragBullet: {
+    type: ShrapnelBulletType
+    serrations: 0
+    toColor: EBE161
+    length: 25
+    lifetime: 15
+    width: 12
+    hitLarge: true
+    damage: 50
+    impact: true
+    healPercent: 2.5
+    collidesTeam: true
+    healColor: EBE161
+    }
+  fragRandomSpread: 0
+  hitColor: EBE161
+}
+}
+venomshankium: {
+  type: PointBulletType
+  damage: 3000
+  lightningColor: A4C360
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 1000
+  splashDamage: 800
+  splashDamageRadius: 80
+  ammoMultiplier: 1
+  speed: 100
+  absorbable: false
+status: corroded
+statusDuration: 2400
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: A4C360FF
+colorTo: A4C36000
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: A4C360FF
+colorTo: A4C36000
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: A4C36000
+colorTo: A4C360FF
+}
+fragBullets: 20
+fragBullet: {
+spawnUnit: venomshankium-minion
+}
+}
+windforceium: {
+  type: PointBulletType
+  damage: 2000
+  lightningColor: 929EAE
+  lightning: 5
+  lightningLength: 12
+  lightningDamage: 900
+  splashDamage: 500
+  splashDamageRadius: 80
+  ammoMultiplier: 1
+  speed: 100
+  absorbable: false
+status: windforces-disarmerment
+statusDuration: 6000
+trailSpacing: 10
+trailEffect: scatheSlash
+despawnSound: blockExplodeElectricBig
+despawnHit: true
+hitEffect: [
+{
+type: WaveEffect
+sizeFrom: 80
+sizeTo: 160
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow5Out
+colorInterp: exp5Out
+lifetime: 120
+colorFrom: 929EAEFF
+colorTo: 929EAE00
+startDelay: 0
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 80
+sizeTo: 80
+interp: exp5Out
+colorFrom: 929EAEFF
+colorTo: 929EAE00
+lifetime: 120
+particles: 1
+startDelay: 0
+}
+]
+chargeEffect: {
+type: WaveEffect
+sizeFrom: 120
+sizeTo: 0
+strokeFrom: 5
+strokeTo: 0
+sizeInterp: pow3In
+colorInterp: exp5Out
+lifetime: 32
+colorFrom: 929EAE00
+colorTo: 929EAEFF
+}
+}
+}
+ammoPerShot: 10
+research: {
+    parent: sfoth-factory
+    requirements: [
+darkheartium/850
+firebrandium/850
+ghostwalkerium/850
+icedaggerium/850
+illuminaium/850
+swordium/850
+venomshankium/850
+windforceium/850
+]
+}
