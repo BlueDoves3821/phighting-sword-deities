@@ -57,6 +57,7 @@ targetBlocks: true
 targetHealing: true
 smokeEffect: shootSmokeSquareBig
 shootSound: swordium-laser-shoot
+loopSound: loopRegen
 chargeSound: swordium-laser-charge
 shootY: 17
 reload: 120
@@ -76,6 +77,14 @@ suffix: "-barrel"
 progress: recoil
 under: true
 moveY: -3
+}
+{
+suffix: "-glow"
+progress: warmup
+color: ffffff00
+colorTo: ffffff20
+outline: false
+layerOffset: 0.2
 }
 ]
 }
