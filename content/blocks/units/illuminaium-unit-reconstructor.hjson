@@ -1,0 +1,45 @@
+type: Reconstructor
+name: "[#E2BAF5]Illuminaium []Unit Reconstructor"
+description: '''
+Despite the name, it can reconstruct other non-[#e2baf5]illuminaium[] units into a similar, but sometimes upgraded unit, requires [#e2baf5]illuminaium[] ichor to operate.
+'''
+details: '''
+note: this reconstructor is a sanbox-exclusive block at this point due to it's implementation being too early, however, in a future update, there will be units exclusive to this reconstructor,
+there'll be 4 placeholder upgrades available here, but it'll be replaced eventually,
+but even then, units constructed from the reconstructor may not have a build cost, thus returning nothing when sent into a deconstructor.
+'''
+hideDetails: false
+size: 7
+health: 1500
+armor: 5
+configurable: true
+requirements: [
+  swordium/450
+  illuminaium/450
+]
+constructTime: 1200
+liquidCapacity: 450
+category: units
+upgrades: [
+    [
+    darkheartium-walker,
+    darkheartium-base-clearer
+    ]
+    [
+    ghostwalkerium-drone,
+    ghostwalkerium-drone-suppressor
+    ]
+    [
+    illuminaium-hovership,
+    illuminaium-hovership-railgun
+    ]
+    [
+    swordium-melee-unit,
+    swordium-melee-unit-all-mighty-axle-arc
+    ]
+  ]
+consumes: {
+  liquid: illuminaium-ichor/0.833333333
+}
+category: units
+BuildVisibility: sandboxOnly
