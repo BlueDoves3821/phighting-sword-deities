@@ -1,0 +1,26 @@
+type: Radar
+// formerly the only radar available in the mod before this update, old file name replaced with a more "generic radar"
+name: "[#ff5959]Swordium []Sector Radar"
+description: '''
+A large radar with a large radius, may be large enough to de-fog the entire sector, can be placed on deep liquids.
+'''
+size: 5
+health: 2000
+requirements: [
+ swordium/400
+]
+consumesPower: false
+placeableLiquid: true
+category: effect
+fogRadius: 750
+ambientSound: loopMachineSpin
+ambientSoundVolume: 0.1
+glowColor: ff5959ff
+glowScl: 10
+rotateSpeed: 0.5
+  research: {
+    parent: swordium-upgraded-radar
+    requirements: [
+      swordium/400
+]
+}

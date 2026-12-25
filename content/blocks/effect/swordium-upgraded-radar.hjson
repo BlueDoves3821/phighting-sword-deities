@@ -1,0 +1,25 @@
+type: Radar
+name: "[#ff5959]Swordium []Upgraded Radar"
+description: '''
+An upgraded radar that reveals terrain/units in the fog of war, can be placed on deep liquids.
+'''
+size: 3
+health: 900
+requirements: [
+ swordium/250
+]
+consumesPower: false
+placeableLiquid: true
+category: effect
+fogRadius: 100
+ambientSound: loopMachineSpin
+ambientSoundVolume: 0.1
+glowColor: ff5959ff
+glowScl: 10
+rotateSpeed: 1
+  research: {
+    parent: swordium-radar
+    requirements: [
+      swordium/250
+]
+}

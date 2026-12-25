@@ -1,25 +1,26 @@
 type: Radar
+// Before the update that adds new radars, this file held code that's now known as "Swordium Sector Radar"
 name: "[#ff5959]Swordium []Radar"
 description: '''
-A large radar with a high radius, can be placed on deep liquids.
+A radar that reveals terrain/units in the fog of war, can be placed on deep liquids.
 '''
-size: 5
-health: 2000
+size: 2
+health: 450
 requirements: [
- swordium/500
+ swordium/50
 ]
 consumesPower: false
 placeableLiquid: true
 category: effect
-fogRadius: 750
+fogRadius: 30
 ambientSound: loopMachineSpin
 ambientSoundVolume: 0.1
 glowColor: ff5959ff
 glowScl: 10
-rotateSpeed: 0.35
+rotateSpeed: 1.25
   research: {
     parent: swordium-buildings
     requirements: [
-      swordium/500
+      swordium/50
 ]
 }
