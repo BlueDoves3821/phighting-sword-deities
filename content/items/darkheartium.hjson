@@ -6,6 +6,7 @@ An unstable material, highly explosive & flammable, used for builds that are cha
 color: 70AC30
 explosiveness: 10
 flammability: 4.5
+cost: 2.5
   research: {
     parent: swordium
     requirements: []

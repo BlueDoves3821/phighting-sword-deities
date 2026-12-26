@@ -8,6 +8,7 @@ details: '''
 [#3A3A82]"Gotta make momma proud!"
 '''
 explosiveness: 0.65
+cost: 4.25
   research: {
     parent: windforceium
     requirements: []

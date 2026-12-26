@@ -5,6 +5,7 @@ A radioactive material mostly used to summon it's minions or draw power from spo
 '''
 color: A4C360
 radioactivity: 1
+cost: 2.5
   research: {
     parent: swordium
     requirements: []

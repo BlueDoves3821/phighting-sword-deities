@@ -4,6 +4,7 @@ description: '''
 Anything built with this material cannot be auto-targeted, and unless if it's manually being targeted, it renders it invisible to enemies, perfect for sneak attacks.
 '''
 color: C2C2C2
+cost: 2.5
   research: {
     parent: swordium
     requirements: []

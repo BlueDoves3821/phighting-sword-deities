@@ -5,6 +5,7 @@ An extremely powerful material, highly effective when used as ammo, heavily char
 '''
 color: E2BAF5
 charge: 1.25
+cost: 2.5
   research: {
     parent: swordium
     requirements: []

@@ -4,6 +4,7 @@ description: '''
 A cold material, can either be melted into water in times of deficit, or mixed with water to make a highly effective coolant.
 '''
 color: 97CCE1
+cost: 2.5
   research: {
     parent: swordium
     requirements: []

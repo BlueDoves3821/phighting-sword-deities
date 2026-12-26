@@ -6,6 +6,7 @@ buildings, units & anything in between depends on this material,
 can be converted into either of the 7 sword deities.
 '''
 color: ff5959
+cost: 2
   research: {
     parent: the-swords
     requirements: []
