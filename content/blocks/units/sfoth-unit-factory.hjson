@@ -6,6 +6,7 @@ Constructs multiple types of units by utlizing [#ff5959]swordium []& any sword d
 type: UnitFactory
 size: 5
 consumesPower: false
+health: 920
 plans: [
    {
     unit: ban-hammerium-melee-tank

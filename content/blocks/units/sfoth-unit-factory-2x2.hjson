@@ -7,6 +7,7 @@ Can only build units up to 2x2 in size.
 type: UnitFactory
 size: 2
 consumesPower: false
+health: 480
 plans: [
    {
     unit: ban-hammerium-shield-repairer
