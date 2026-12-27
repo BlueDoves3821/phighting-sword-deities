@@ -98,6 +98,22 @@ radius: 80
 timeDuration: 0
 timeIncrease: 0
 unitDamageScl: 0
+intervalBullets: 1
+bulletInterval: 0.01
+intervalRandomSpread: 30
+intervalSpread: 50
+intervalBullet: {
+type: LiquidBulletType
+    liquid: darkheartium-liquid
+    drag: 0
+    pierce: true
+    pierceCap: 30
+    damage: 0
+    lifetime: 60
+    speed: 5
+    status: darkhearts-curse
+    statusDuration: 600
+}
 }
 }
 despawnEffect: [
