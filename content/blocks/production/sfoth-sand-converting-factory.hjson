@@ -1,0 +1,86 @@
+type: Separator
+  name: "SFOTH Sand Converting Factory"
+  description: "Converts sand into one of the 11 materials, requires both oil, [#e2baf5]illuminaium[] ichor & power to operate."
+	size: 4
+ itemCapacity: 200
+ liquidCapacity: 200
+ health: 950
+	craftTime: 10
+	hasItems: true
+	hasLiquids: true
+ ambientSound: loopTech
+priority: -2
+targetable: false
+consumes: {
+  items: [
+    sand/10
+  ]
+  liquids: [
+    oil/0.5
+    illuminaium-ichor/0.25
+  ]
+  power: 2.5
+}
+	results: [
+   ban-hammerium/1
+   darkheartium/4
+   domium/2
+   firebrandium/4
+   ghostwalkerium/4
+   icedaggerium/4
+   illuminaium/4
+   swordium/8
+   valkium/2
+   venomshankium/4
+   windforceium/4
+	]
+research: {
+    parent: sfoth-factory
+    requirements: [
+darkheartium/240
+firebrandium/240
+ghostwalkerium/240
+icedaggerium/240
+illuminaium/240
+swordium/240
+venomshankium/240
+windforceium/240
+]
+}
+category: crafting
+requirements: [
+darkheartium/240
+firebrandium/240
+ghostwalkerium/240
+icedaggerium/240
+illuminaium/240
+swordium/240
+venomshankium/240
+windforceium/240
+]
+drawer: [
+  {
+    type: DrawRegion
+    suffix: "-bottom"
+  }
+  {
+    type: DrawLiquidTile
+    drawLiquid: oil
+    padding: 0
+  }
+  {
+    type: DrawRegion
+    suffix: "-mid"
+  }
+  {
+    type: DrawLiquidTile
+    drawLiquid: illuminaium-ichor
+      padLeft: 2
+      padTop: 2
+      padBottom: 8
+      padRight: 17
+  }
+{
+  type: DrawDefault
+}
+]
