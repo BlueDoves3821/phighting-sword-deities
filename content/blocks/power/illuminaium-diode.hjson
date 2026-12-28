@@ -1,0 +1,19 @@
+// Despite the user not using diodes in their builds, this was added just in case if anyone somehow needs this.
+type: PowerDiode
+name: "[#e2baf5]Illuminaium[] Diode"
+description: '''
+Moves battery power in one direction when the other side has less power.
+'''
+health: 300
+requirements: [
+swordium/15
+illuminaium/15
+]
+category: power
+research: {
+    parent: illuminaium-battery
+    requirements: [
+      swordium/15
+      illuminaium/15
+]
+}
