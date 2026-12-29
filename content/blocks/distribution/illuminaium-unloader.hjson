@@ -1,0 +1,25 @@
+name: "[#e2baf5]Illuminaium []Unloader"
+description: '''
+Made with [#ff5959]swordium[] & [#e2baf5]illuminaium[], fast unloading speed, can both conduct & hold power.
+'''
+	type: Unloader
+	health: 400
+	speed: 0.2
+	requirements: [
+		swordium/20
+        illuminaium/20
+	]
+	category: distribution
+  research: {
+    parent: illuminaium-stack-duct
+    requirements: [
+      swordium/20
+      illuminaium/20
+]
+}
+consumes: {
+  powerBuffered: 1000
+}
+hasPower: true
+outputsPower: true
+conductivePower: true
