@@ -5,7 +5,7 @@ Made with [#ff5959]swordium[] & [#e2baf5]illuminaium[], fast unloading speed, ca
 	type: Unloader
 	health: 800
     size: 2
-	speed: 0.2
+	speed: 0.07
 	requirements: [
 		swordium/40
         illuminaium/40
