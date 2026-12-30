@@ -31,28 +31,6 @@ range: 2800
 targetable: false
 priority: -2
 baseExplosiveness: 500
-shootEffect: {
-    type: MultiEffect
-    effects: [shootSmokeSquareSparse, {
-type: SoundEffect
-sound: acceleratorConstruct
-maxPitch: 1.2
-minPitch: 1.2
-minVolume: 1
-maxVolume: 1
-effect: none
-}
-{
-type: SoundEffect
-sound: shootForeshadow
-maxPitch: 1.05
-minPitch: 1.05
-minVolume: 1
-maxVolume: 1
-effect: none
-}
-]
-}
 targetBlocks: true
 targetHealing: true
 smokeEffect: shootSmokeSquareBig
@@ -88,7 +66,7 @@ layerOffset: 0.2
 }
 ]
 }
-// just realized that the trail effect is NOT colorable, but i decided to work it in.
+// Changed the trail effect so that it's colorable, replacing the scatheSlash effect that was NOT colorable.
 ammoTypes: {
 ban-hammerium: {
   type: PointBulletType
@@ -104,8 +82,68 @@ ban-hammerium: {
   absorbable: false
 status: ban-hammers-stun
 statusDuration: 2400
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: 3a3a82ff
+colorTo: 2d2d6400
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: 3a3a8280
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: 3a3a82ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: 3a3a82ff
+colorTo: 2d2d6400
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -119,7 +157,7 @@ sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
 colorFrom: 3a3a8aFF
-colorTo: 3a3a8200
+colorTo: 2d2d6400
 startDelay: 0
 }
 {
@@ -129,7 +167,7 @@ sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
 colorFrom: 3a3a82FF
-colorTo: 3a3a8200
+colorTo: 2d2d6400
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -144,7 +182,7 @@ strokeTo: 0
 sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
-colorFrom: 3a3a8200
+colorFrom: 2d2d6400
 colorTo: FFFFFFFF
 }
 }
@@ -162,8 +200,68 @@ darkheartium: {
   absorbable: false
 status: darkhearts-curse
 statusDuration: 2400
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: A6FF47ff
+colorTo: 45691d00
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: 70ac3080
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: 70ac30ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: A6FF47ff
+colorTo: 45691d00
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -176,8 +274,8 @@ strokeTo: 0
 sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
-colorFrom: 70AC30FF
-colorTo: 70AC3000
+colorFrom: A6FF47FF
+colorTo: 45691d00
 startDelay: 0
 }
 {
@@ -186,8 +284,8 @@ length: 0
 sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
-colorFrom: 70AC30FF
-colorTo: 70AC3000
+colorFrom: A6FF47FF
+colorTo: 45691d00
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -202,7 +300,7 @@ strokeTo: 0
 sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
-colorFrom: 70AC3000
+colorFrom: 45691d00
 colorTo: FFFFFFFF
 }
 }
@@ -218,8 +316,68 @@ domium: {
   ammoMultiplier: 1
   speed: 100
   absorbable: false
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: c46be3ff
+colorTo: 9652ae00
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: c46be380
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: c46be3ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: c46be3ff
+colorTo: 9652ae00
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -232,8 +390,8 @@ strokeTo: 0
 sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
-colorFrom: C46BE3FF
-colorTo: C46BE300
+colorFrom: c46be3ff
+colorTo: 9652ae00
 startDelay: 0
 }
 {
@@ -242,8 +400,8 @@ length: 0
 sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
-colorFrom: C46BE3FF
-colorTo: C46BE300
+colorFrom: c46be3ff
+colorTo: 9652ae00
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -258,7 +416,7 @@ strokeTo: 0
 sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
-colorFrom: C46BE300
+colorFrom: 9652ae00
 colorTo: FFFFFFFF
 }
 fragBullets: 10
@@ -307,8 +465,68 @@ firebrandium: {
   ammoMultiplier: 1
   speed: 100
   absorbable: false
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: 861C00FF
+colorTo: 51110000
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: 861c0080
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: 861c00ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: 861C00FF
+colorTo: 51110000
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 status: melting
@@ -324,7 +542,7 @@ sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
 colorFrom: 861C00FF
-colorTo: 861C0000
+colorTo: 51110000
 startDelay: 0
 }
 {
@@ -334,7 +552,7 @@ sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
 colorFrom: 861C00FF
-colorTo: 861C0000
+colorTo: 51110000
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -349,7 +567,7 @@ strokeTo: 0
 sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
-colorFrom: 861C0000
+colorFrom: 51110000
 colorTo: FFFFFFFF
 }
 fragBullets: 20
@@ -379,8 +597,68 @@ ghostwalkerium: {
   speed: 100
   absorbable: false
   shieldDamageMultiplier: 50
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: ffffffff
+colorTo: c2c2c200
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: C2C2C2C280
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: C2C2C2ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: ffffffff
+colorTo: c2c2c200
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -437,8 +715,68 @@ icedaggerium: {
   absorbable: false
 status: icedaggers-freezing
 statusDuration: 2400
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: 97CCE1ff
+colorTo: 5D7D8B00
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: 97CCE180
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: 97CCE1ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: 97CCE1ff
+colorTo: 5D7D8B00
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -451,8 +789,8 @@ strokeTo: 0
 sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
-colorFrom: 97CCE1FF
-colorTo: 97CCE100
+colorFrom: 97CCE1ff
+colorTo: 5D7D8B00
 startDelay: 0
 }
 {
@@ -461,8 +799,8 @@ length: 0
 sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
-colorFrom: 97CCE1FF
-colorTo: 97CCE100
+colorFrom: 97CCE1ff
+colorTo: 5D7D8B00
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -477,7 +815,7 @@ strokeTo: 0
 sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
-colorFrom: 97CCE100
+colorFrom: 5D7D8B00
 colorTo: FFFFFFFF
 }
 }
@@ -495,8 +833,68 @@ illuminaium: {
   ammoMultiplier: 2
   speed: 100
   absorbable: false
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: e2baf5ff
+colorTo: 8a729700
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: e2baf580
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: e2baf5ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: e2baf5ff
+colorTo: 8a729700
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -509,8 +907,8 @@ strokeTo: 0
 sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
-colorFrom: E2BAF5FF
-colorTo: E2BAF500
+colorFrom: e2baf5ff
+colorTo: 8a729700
 startDelay: 0
 }
 {
@@ -519,8 +917,8 @@ length: 0
 sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
-colorFrom: E2BAF5FF
-colorTo: E2BAF500
+colorFrom: e2baf5ff
+colorTo: 8a729700
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -535,7 +933,7 @@ strokeTo: 0
 sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
-colorFrom: E2BAF500
+colorFrom: 8a729700
 colorTo: FFFFFFFF
 }
 }
@@ -551,8 +949,68 @@ swordium: {
   ammoMultiplier: 1
   speed: 100
   absorbable: false
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: FF5959FF
+colorTo: 9D383800
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: ff595980
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: ff5959ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: FF5959FF
+colorTo: 9D383800
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -566,7 +1024,7 @@ sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
 colorFrom: FF5959FF
-colorTo: FF595900
+colorTo: 9D383800
 startDelay: 0
 }
 {
@@ -576,7 +1034,7 @@ sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
 colorFrom: FF5959FF
-colorTo: FF595900
+colorTo: 9D383800
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -591,7 +1049,7 @@ strokeTo: 0
 sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
-colorFrom: FF595900
+colorFrom: 9D383800
 colorTo: FFFFFFFF
 }
 }
@@ -609,8 +1067,68 @@ valkium: {
   absorbable: false
     healPercent: 40
     collidesTeam: true
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: ebe161ff
+colorTo: B4AC4A00
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: ebe16180
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: ebe161ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: ebe161ff
+colorTo: B4AC4A00
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -623,8 +1141,8 @@ strokeTo: 0
 sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
-colorFrom: EBE161FF
-colorTo: EBE16100
+colorFrom: ebe161ff
+colorTo: B4AC4A00
 startDelay: 0
 }
 {
@@ -633,8 +1151,8 @@ length: 0
 sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
-colorFrom: EBE161FF
-colorTo: EBE16100
+colorFrom: ebe161ff
+colorTo: B4AC4A00
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -649,24 +1167,12 @@ strokeTo: 0
 sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
-colorFrom: EBE16100
+colorFrom: b4ac4a00
 colorTo: FFFFFFFF
 }
 fragBullets: 10
 fragBullet: {
   type: BasicBulletType
-  shootEffect:{
-    type: MultiEffect
-    effects:[shootSmokeSquare, {
-    type: WaveEffect
-    colorFrom: EBE161FF
-    colorTo: B4AC4A00
-    sizeTo: 4
-    strokeFrom: 4
-    lifetime: 24
-    }
-    ]
-}
   smokeEffect: vaporSmall
   homingPower: 0.2
   speed: 30
@@ -724,8 +1230,68 @@ venomshankium: {
   absorbable: false
 status: corroded
 statusDuration: 2400
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: A4C360ff
+colorTo: 65773C00
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: a4c36080
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: a4c360ff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: A4C360ff
+colorTo: 65773C00
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -738,8 +1304,8 @@ strokeTo: 0
 sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
-colorFrom: A4C360FF
-colorTo: A4C36000
+colorFrom: A4C360ff
+colorTo: 65773C00
 startDelay: 0
 }
 {
@@ -748,8 +1314,8 @@ length: 0
 sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
-colorFrom: A4C360FF
-colorTo: A4C36000
+colorFrom: A4C360ff
+colorTo: 65773C00
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -764,8 +1330,8 @@ strokeTo: 0
 sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
-colorFrom: A4C36000
-colorTo: A4C360FF
+colorFrom: 65773C00
+colorTo: FFFFFFFF
 }
 fragBullets: 20
 fragBullet: {
@@ -786,8 +1352,68 @@ windforceium: {
   absorbable: false
 status: windforces-disarmerment
 statusDuration: 6000
-trailSpacing: 10
-trailEffect: scatheSlash
+trailSpacing: 17
+trailEffect: {
+type: ParticleEffect
+particles: 1
+length: 0
+lifetime: 50
+sizeFrom: 25
+sizeTo: 25
+region: sword-deities-mod-sfoth-point-turret-trail-fx
+colorFrom: 929EAEFF
+colorTo: 5A616B00
+}
+shootEffect: {
+    type: MultiEffect
+    effects: [shootSmokeSquareSparse, {
+type: SoundEffect
+sound: acceleratorConstruct
+maxPitch: 1.2
+minPitch: 1.2
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: SoundEffect
+sound: shootForeshadow
+maxPitch: 1.05
+minPitch: 1.05
+minVolume: 1
+maxVolume: 1
+effect: none
+}
+{
+type: ExplosionEffect
+smokeColor: 5B5B5B80
+smokeRad: 25
+smokes: 20
+smokeSize: 9
+smokeSizeBase: 0
+sparkColor: 929EAE80
+sparkLen: 12
+sparkRad: 25
+sparks: 20
+sparkStroke: 4
+waveColor: 929EAEff
+waveLife: 60
+waveRad: 60
+lifetime: 75
+}
+{
+type: ParticleEffect
+length: 0
+sizeFrom: 20
+sizeTo: 20
+region: circle-shadow
+colorFrom: 929EAEFF
+colorTo: 5A616B00
+lifetime: 60
+particles: 1
+}
+]
+}
 despawnSound: blockExplodeElectricBig
 despawnHit: true
 hitEffect: [
@@ -801,7 +1427,7 @@ sizeInterp: pow5Out
 colorInterp: exp5Out
 lifetime: 120
 colorFrom: 929EAEFF
-colorTo: 929EAE00
+colorTo: 5A616B00
 startDelay: 0
 }
 {
@@ -811,7 +1437,7 @@ sizeFrom: 80
 sizeTo: 80
 interp: exp5Out
 colorFrom: 929EAEFF
-colorTo: 929EAE00
+colorTo: 5A616B00
 lifetime: 120
 particles: 1
 startDelay: 0
@@ -827,7 +1453,7 @@ sizeInterp: pow3In
 colorInterp: exp5Out
 lifetime: 32
 colorFrom: 929EAE00
-colorTo: 929EAEFF
+colorTo: FFFFFFFF
 }
 }
 }
