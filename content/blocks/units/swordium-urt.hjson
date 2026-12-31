@@ -11,6 +11,9 @@ repairRadius: 600
 consumes: {
   power: 1.5
 }
+hasPower: true
+outputsPower: true
+conductivePower: true
 liquidCapacity: 250
 coolEffect: fuelburn
 coolantMultiplier: 2.5
