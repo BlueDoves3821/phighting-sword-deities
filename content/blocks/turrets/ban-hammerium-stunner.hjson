@@ -3,6 +3,7 @@ name: "[#3A3A82]Ban-Hammerium []Stunner",
 description: "Fires a projectile that stuns enemies, cannot damage buildings.",
     targetAir: true
     targetGround: true
+	targetBlocks: false
     health: 2300
     size: 4
     reload: 120
