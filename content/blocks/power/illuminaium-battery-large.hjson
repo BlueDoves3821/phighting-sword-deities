@@ -12,7 +12,7 @@ A large battery that can hold alot of power.
     fullLightColor: E2BAF5
     emptyLightColor: 989AA4
     consumes: {
-        powerBuffered: 34000
+        powerBuffered: 340000
     }
 	requirements: [
 		swordium/40
