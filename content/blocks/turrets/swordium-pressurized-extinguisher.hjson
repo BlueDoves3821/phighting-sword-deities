@@ -67,7 +67,7 @@ ammoTypes: {
     knockback: 10
     lifetime: 60
     speed: 15
-    status: freezing
+    status: icedaggers-freezing
     statusDuration: 640
 }
   darkheartium-liquid: {
